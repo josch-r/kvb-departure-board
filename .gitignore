@@ -1,0 +1,24 @@
+# ── Secrets ───────────────────────────────────────────────────────────────
+# WiFi credentials live here, NEVER commit. Copy include/secrets.example.h ->
+# include/secrets.h and fill in real values.
+include/secrets.h
+
+# ── PlatformIO build artifacts ────────────────────────────────────────────
+.pio/
+*.elf
+*.bin
+*.map
+
+# ── Compiled tooling (rebuild from tools/fontconvert.c) ───────────────────
+tools/fontconvert
+tools/*.log
+*.bak
+
+# ── Editor / agent / OS cruft ─────────────────────────────────────────────
+.claude/
+.agents/
+skills-lock.json
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
