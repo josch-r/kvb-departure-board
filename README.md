@@ -17,8 +17,11 @@ Display" (CYD)**.
 <sub>All on-screen text is German. Real Public Sans GFXFF font (0x20–0xFF) so `Sülz`,
 `Königsforst`, `sofort` render with correct umlauts — no de-accent fallback.</sub>
 
-<!-- 📷 Tip: drop a photo of the finished board here -->
-<!-- ![The board running](docs/board.jpg) -->
+<br>
+
+<img src="docs/board.svg" alt="KVB departure board preview" width="640">
+
+<sub>☝️ Placeholder mock — swap <code>docs/board.svg</code> for a real photo of your board.</sub>
 
 </div>
 
