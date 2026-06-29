@@ -85,7 +85,11 @@ cd kvb-departure-board
 # secrets.h is git-ignored — create it from the template and fill in real values:
 cp include/secrets.example.h include/secrets.h
 $EDITOR include/secrets.h        # set WIFI_SSID and WIFI_PASSWORD
+                                 # ($EDITOR not set? use: open -e include/secrets.h, or just edit it in your IDE)
 ```
+
+> A fresh clone has **no** `secrets.h` — this copy step is required. Skip it and the build
+> fails with a missing-`secrets.h` error.
 
 > ⚠️ **The ESP32 is 2.4 GHz-only.** It cannot join a 5 GHz network — a `…5G` SSID will sit on
 > "connecting" forever. Use your **2.4 GHz** SSID.
